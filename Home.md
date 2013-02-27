@@ -18,7 +18,7 @@ The latest version is {{Latest version}} or checkout from subversion: <https://m
 ## Project Logo ##
 Currently mwclient has no logo. You may propose a logo by uploading it here. If the developers like it, it might become the actual mwclient logo. By adding a logo in the gallery below, you thereby release the copyrights under the MIT license as specified in the last section of the [README](http://mwclient.svn.sourceforge.net/viewvc/mwclient/trunk/mwclient/README.txt?view=markup).
 
-![Logo proposal](https://sourceforge.net/apps/mediawiki/mwclient/index.php?title=File:Logo.trim.png)
+![Logo proposal](https://sourceforge.net/apps/mediawiki/mwclient/nfs/project/m/mw/mwclient/9/96/Logo.trim.png)
 
 ## Developers wanted ##
 Additional developers and patch submitters are wanted. Send an email to <btongminh@users.sourceforge.net> for more information.
