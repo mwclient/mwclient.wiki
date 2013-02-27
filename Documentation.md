@@ -71,4 +71,4 @@
 * [[EditPage]]
 
 ----
-*This page was imported from the [mwclient wiki at SourceForge](https://sourceforge.net/apps/mediawiki/mwclient/). The imported version was dated from [23:24, 17 March 2012](https://sourceforge.net/apps/mediawiki/mwclient/index.php?title=Documentation&oldid=122), and its only editor was Derrickcoetzee ([@dcoetzee](https://github.com/dcoetzee)).*
+*This page was originally imported from the [mwclient wiki at SourceForge](https://sourceforge.net/apps/mediawiki/mwclient/). The imported version was dated from [23:24, 17 March 2012](https://sourceforge.net/apps/mediawiki/mwclient/index.php?title=Documentation&oldid=122), and its only editor was Derrickcoetzee ([@dcoetzee](https://github.com/dcoetzee)).*
