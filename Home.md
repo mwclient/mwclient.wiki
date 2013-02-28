@@ -24,4 +24,4 @@ Currently mwclient has no logo. You may propose a logo by uploading it here. If 
 Additional developers and patch submitters are wanted. Send an email to <btongminh@users.sourceforge.net> for more information.
 
 ----
-*This page was originally imported from the [mwclient wiki at SourceForge](https://sourceforge.net/apps/mediawiki/mwclient/). The imported version was dated from [00:10, 27 June 2012](https://sourceforge.net/apps/mediawiki/mwclient/index.php?title=Main_Page&oldid=138), and its editors include Btongminh, Dmb000006 ([@dbolser](https://github.com/dbolser)) and Derrickcoetzee ([@dcoetzee](https://github.com/dcoetzee)).*
+*This page was originally imported from the [mwclient wiki at SourceForge](https://sourceforge.net/apps/mediawiki/mwclient/). The imported version was dated from [00:10, 27 June 2012](https://sourceforge.net/apps/mediawiki/mwclient/index.php?title=Main_Page&oldid=138), and its editors include Btongminh ([@btongminh](https://github.com/btongminh)), Dmb000006 ([@dbolser](https://github.com/dbolser)) and Derrickcoetzee ([@dcoetzee](https://github.com/dcoetzee)).*
