@@ -7,7 +7,7 @@ This version supports MediaWiki 1.11 and above.
 See [[Documentation]].
 
 ## About this wiki ##
-Until I find out a way to allow anonymous editing, you need to have a SourceForge account to edit pages. As a user of mwclient you undoubtedly know how wikis work, this one is not different from it. Thus feel free to edit, add and remove content to this wiki as long as it is in some way useful to mwclient.
+Until I find out a way to allow anonymous editing, you need to have a GitHub account to edit pages. As a user of mwclient you undoubtedly know how wikis work, this one is not different from it. Thus feel free to edit, add and remove content to this wiki as long as it is in some way useful to mwclient.
 
 ### License ###
 By contributing content to mwclient or this wiki, you release its copyrights under the MIT license as specified in the last section of the [README](http://mwclient.svn.sourceforge.net/viewvc/mwclient/trunk/mwclient/README.txt?view=markup). 
