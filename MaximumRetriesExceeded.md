@@ -1,4 +1,4 @@
-**MaximumRetriesExceeded** is raised when an API call fails and is repeatedly retried until all retries are exhausted. API calls are only retried if `mwclient` believes waiting and then retrying is likely to resolve the issue. Some issues that can cause this include:
+**MaximumRetriesExceeded** is raised when an API call fails and is repeatedly retried until all retries are exhausted. API calls are only retried if mwclient believes waiting and then retrying is likely to resolve the issue. Some issues that can cause this include:
 
 * Repeated HTTP errors
 * Repeated internal database connection errors
