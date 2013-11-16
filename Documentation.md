@@ -1,6 +1,6 @@
 ## Overview documents ##
-* [README](http://mwclient.svn.sourceforge.net/viewvc/mwclient/trunk/mwclient/README.txt?view=markup): distributed with mwclient, contains a brief overview of mwclient's functionality, an example, and the license.
-* [REFERENCE](http://mwclient.svn.sourceforge.net/viewvc/mwclient/trunk/mwclient/REFERENCE.txt?view=markup): distributed with mwclient, provides a brief, incomplete class reference.
+* [README](https://github.com/mwclient/mwclient/blob/master/README.rst): distributed with mwclient, contains a brief overview of mwclient's functionality, an example, and the license.
+* [REFERENCE](https://github.com/mwclient/mwclient/blob/master/REFERENCE.md): distributed with mwclient, provides a brief, incomplete class reference.
 
 ## Tutorials ##
 
