@@ -16,49 +16,49 @@ Deletion, moving, and purging of pages is also supported. Many lists related to 
 
 ## Method reference
 
-* *(constructor)* [[Page.__init__]]
-* [[Page.edit]]
-* [[Page.save]]
-* [[Page.can]]
-* [[Page.delete]]
-* [[Page.get_expanded]]
-* [[Page.move]]
-* [[Page.purge]]
+* [__init](Page.__init__) *(constructor)*
+* [edit](Page.edit)
+* [save](Page.save)
+* [can](Page.can)
+* [delete](Page.delete)
+* [get_expanded](Page.get_expanded)
+* [move](Page.move)
+* [purge](Page.purge)
 
 ### List methods
 
-* [[Page.backlinks]]
-* [[Page.categories]]
-* [[Page.embeddedin]]
-* [[Page.extlinks]]
-* [[Page.images]]
-* [[Page.langlinks]]
-* [[Page.links]]
-* [[Page.revisions]]
-* [[Page.templates]]
+* [backlinks](Page.backlinks)
+* [categories](Page.categories)
+* [embeddedin](Page.embeddedin)
+* [extlinks](Page.extlinks)
+* [images](Page.images)
+* [langlinks](Page.langlinks)
+* [links](Page.links)
+* [revisions](Page.revisions)
+* [templates](Page.templates)
 
 ### Internal methods
 
-* [[Page.__repr__]]
-* [[Page.__unicode__]]
-* *(static)* [[Page.strip_namespace]]
-* *(static)* [[Page.normalize_title]]
-* [[Page.get_token]]
-* [[Page.handle_edit_error]]
+* [__repr__](Page.__repr__)
+* [__unicode__](Page.__unicode__)
+* [strip_namespace](Page.strip_namespace) *(static)*
+* [normalize_title](Page.normalize_title) *(static)*
+* [get_token](Page.get_token)
+* [handle_edit_error](Page.handle_edit_error)
 
 ## Data member reference
 
-* [[Page.site]]
-* [[Page.name]]
-* [[Page.namespace]]
-* [[Page.touched]]
-* [[Page.revision]]
-* [[Page.exists]]
-* [[Page.length]]
-* [[Page.protection]]
-* [[Page.redirect]]
-* [[Page.last_rev_time]]
-* [[Page.edit_time]]
+* [site](Page.site)
+* [name](Page.name)
+* [namespace](Page.namespace)
+* [touched](Page.touched)
+* [revision](Page.revision)
+* [exists](Page.exists)
+* [length](Page.length)
+* [protection](Page.protection)
+* [redirect](Page.redirect)
+* [last_rev_time](Page.last_rev_time)
+* [edit_time](Page.edit_time)
 
 ----
 *This page was originally imported from the old [mwclient wiki at SourceForge](https://sourceforge.net/apps/mediawiki/mwclient/). The imported version was dated from [01:54, 6 February 2012](https://sourceforge.net/apps/mediawiki/mwclient/index.php?title=Page&oldid=100), and its only editor was Derrickcoetzee ([@dcoetzee](https://github.com/dcoetzee)).*
