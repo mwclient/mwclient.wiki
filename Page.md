@@ -16,7 +16,7 @@ Deletion, moving, and purging of pages is also supported. Many lists related to 
 
 ## Method reference
 
-* [__init](Page.__init__) *(constructor)*
+* [\__init__](Page.__init__) *(constructor)*
 * [edit](Page.edit)
 * [save](Page.save)
 * [can](Page.can)
@@ -39,8 +39,8 @@ Deletion, moving, and purging of pages is also supported. Many lists related to 
 
 ### Internal methods
 
-* [__repr__](Page.__repr__)
-* [__unicode__](Page.__unicode__)
+* [\__repr__](Page.__repr__)
+* [\__unicode__](Page.__unicode__)
 * [strip_namespace](Page.strip_namespace) *(static)*
 * [normalize_title](Page.normalize_title) *(static)*
 * [get_token](Page.get_token)
