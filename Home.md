@@ -1,6 +1,6 @@
-<big>Welcome to the **mwclient** wiki</big>
+# Welcome to the **mwclient** wiki!
 
-Mwclient is a client to the [MediaWiki API](http://www.mediawiki.org/wiki/API) and allows access to almost most implemented API functions. Mwclient requires Python 2.x (has yet been ported to Python 3). 
+Mwclient is a client to the [MediaWiki API](http://www.mediawiki.org/wiki/API) and allows access to almost most implemented API functions. Mwclient requires Python 2.x (hasn't yet been ported to Python 3). 
 This version supports MediaWiki 1.11 and above.
 
 ## Documentation ##
