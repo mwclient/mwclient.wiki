@@ -1,4 +1,4 @@
-[[Page]].**namespace** is a data member giving the [[namespace index]] of the page.
+**[[Page]].namespace** is a data member giving the [[namespace index]] of the page.
 
 Typically, this is used to perform different actions depending on the namespace of the page. For example, this recursive function walks a category tree, making a list of all pages in it:
 
