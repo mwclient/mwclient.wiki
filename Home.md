@@ -4,9 +4,9 @@ Mwclient is a client to the [MediaWiki API](http://www.mediawiki.org/wiki/API) a
 This version supports MediaWiki 1.11 and above.
 
 ## About this wiki ##
-As a user of mwclient you most likely know how wikis work, this one is not different from it. Thus feel free to edit, add and remove content to this wiki as long as it is in some way useful to mwclient.
+As a user of mwclient, you most likely know how wikis work; this one is not different. Thus feel free to edit, add and remove content to this wiki as long as it is in some way useful to mwclient.
 
-*Note:* Unlike Mediawiki, currently there's no way to allow anonymous editing on GitHub wikis; you need to have a GitHub account to edit pages.
+*Note:* Unlike on MediaWiki, currently there's no way to allow anonymous editing on GitHub wikis; you need to have a GitHub account to edit pages.
 
 ### License ###
 By contributing content to mwclient or this wiki, you release its copyrights under the MIT license as specified in the [LICENSE.md](../blob/master/LICENSEmd) file.
