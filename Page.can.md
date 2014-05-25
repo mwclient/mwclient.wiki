@@ -1,13 +1,13 @@
 **[[Page]].can**() determines whether the logged-in user (or the anonymous user, if not logged in) can perform a particular action on this page. The result depends both on the user's privileges and the protection level of the page. For example, the following code tests if the user can edit the article on grapefruit:
 
 ```python
- page = site.Pages['Grapefruit']
- if page.can('edit'):
-     text = page.edit()
-     text += "\n[[Category:Fruits]]"
-     page.save(text, summary='Add to category Fruits')
- else:
-     print 'Cannot edit Grapefruit article'
+page = site.Pages['Grapefruit']
+if page.can('edit'):
+    text = page.edit()
+    text += "\n[[Category:Fruits]]"
+    page.save(text, summary='Add to category Fruits')
+else:
+    print 'Cannot edit Grapefruit article'
 ```
 
 It can be helpful in converting exception-handling code into more straightforward procedural code. However, it should be used with caution; see [Notes](#Notes).
