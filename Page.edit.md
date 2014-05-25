@@ -1,5 +1,3 @@
-{{Version|0.6.5}}
-
 **[[Page]].edit**() retrieves the text associated with the current revision of the page, and begins an editing session which can later be completed with [[Page.save]]. Here's a typical usage that moves a page from one category to another:
 
 ```python
