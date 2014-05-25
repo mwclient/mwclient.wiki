@@ -3,7 +3,7 @@
 ```python
 text = page.edit()
 text = text.replace('[[Category:Apples]]', '[[Category:Pears]]')
-page.[[Page.save|save]](text, summary='Moved from category Apples to category Pears')
+page.save(text, summary='Moved from category Apples to category Pears')
 ```
 
 ## Parameters ##
