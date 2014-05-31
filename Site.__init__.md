@@ -1,4 +1,4 @@
-**[[Site]].__init__** connects to the given MediaWiki site and creates a new Site object.
+**[[Site]].\__init__** connects to the given MediaWiki site and creates a new Site object.
 
 ## Parameters##
 
