@@ -1,4 +1,4 @@
-'''[[Site]].Pages''' is a [[PageList]] object that provides access to the [[Page]] object for any page on a site using its full name, as in:
+**[[Site]].Pages** is a [[PageList]] object that provides access to the [[Page]] object for any page on a site using its full name, as in:
 
 ```python
 page = site.Pages['Apple']
