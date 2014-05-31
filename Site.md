@@ -24,19 +24,19 @@ This will raise [[LoginError]] upon failure.
 Site provides access to any page by name as a [[Page]] object via the `Pages` object:
 
 ```python
- page = site.Pages['Apple']
- template = site.Pages['Template:Stub']
- wppage = site.Pages['Wikipedia:Five pillars']
- mwpage = site.Pages['MediaWiki:Aboutsite']
- image = site.Pages['Image:Wiki.png']  # This will return an [[Image]] object
- category = site.Pages['Category:People']  # This will return a [[Category]] object
+page = site.Pages['Apple']
+template = site.Pages['Template:Stub']
+wppage = site.Pages['Wikipedia:Five pillars']
+mwpage = site.Pages['MediaWiki:Aboutsite']
+image = site.Pages['Image:Wiki.png']  # This will return an [[Image]] object
+category = site.Pages['Category:People']  # This will return a [[Category]] object
 ```
 
 For images or categories, you can alternatively use the `Images` or `Categories` object and omit the namespace prefix:
 
 ```python
- image2 = site.Images['Wiki.png'] # The same image as above
- category2 = site.Categories['People'] # The same category as above
+image2 = site.Images['Wiki.png'] # The same image as above
+category2 = site.Categories['People'] # The same category as above
 ```
 
 Currently only HTTP is supported. mwclient cannot connect by HTTPS, and cannot connect to HTTPS-only sites at all.
