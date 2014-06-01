@@ -4,9 +4,9 @@
 
 ## Tutorials ##
 
-* [Querying Wikipedia with mwclient](Tutorial:Querying Wikipedia with mwclient)
-* [Replacing a string for every page in a category](Tutorial:Replacing a string for every page in a category)
-* [Creating a page listing all pages in a category](Tutorial:Creating a page listing all pages in a category)
+* [[Querying Wikipedia with mwclient|Tutorial:Querying Wikipedia with mwclient]]
+* [[Replacing a string for every page in a category|Tutorial:Replacing a string for every page in a category)
+* [[Creating a page listing all pages in a category|Tutorial:Creating a page listing all pages in a category]]
 
 ## Class reference ##
 
