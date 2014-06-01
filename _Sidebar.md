@@ -10,7 +10,7 @@
 
 ## Class reference ##
 
-*Note: red links are pages yet to be created. Feel free to add them!*
+*Note: the red links below are pages yet to be created. Feel free to add them!*
 
 * [[Site]]
     * [[ConfiguredSite]]
