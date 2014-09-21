@@ -7,7 +7,7 @@ page = site.Pages['Apple']
 Once retrieved, the most common operation to perform with a page is to edit it, as in this example that moves a page from one category to another:
 
 ```python
-text = page.edit()
+text = page.text()
 text = text.replace('<nowiki>[[Category:Apples]]</nowiki>', '<nowiki>[[Category:Pears]]</nowiki>')
 page.save(text, summary='Moved from category Apples to category Pears')
 ```
@@ -17,7 +17,7 @@ Deletion, moving, and purging of pages is also supported. Many lists related to 
 ## Method reference
 
 * [\__init__](Page.__init__) *(constructor)*
-* [edit](Page.edit)
+* [text](Page.text)
 * [save](Page.save)
 * [can](Page.can)
 * [delete](Page.delete)
