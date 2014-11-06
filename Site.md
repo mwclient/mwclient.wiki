@@ -39,8 +39,6 @@ image2 = site.Images['Wiki.png'] # The same image as above
 category2 = site.Categories['People'] # The same category as above
 ```
 
-Currently only HTTP is supported. mwclient cannot connect by HTTPS, and cannot connect to HTTPS-only sites at all.
-
 ## Method reference ##
 
 * *(constructor)* [[Site.__init__|__init__]]
