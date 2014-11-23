@@ -2,11 +2,11 @@ Suppose you have a category and wish to replace a given piece of text by a new, 
 
 ```python
 import mwclient
-site = mwclient.Site('en.wikipedia.org')
+site = mwclient.Site(('https', 'en.wikipedia.org'))
 site.login('username', 'password')
 for page in site.Categories['Greek presidants']:
     print page.page_title
-    text = page.edit()
+    text = page.text()
     text = text.replace('[[Category:Greek presidants]]', '[[Category:Greek presidents]]')
     page.save(text, summary='Renaming category Greek presidants to Greek presidents')
 ```
@@ -31,12 +31,12 @@ def replace_in_category(category):
             replace_in_category(page)
         else:
             print page.page_title
-            text = page.edit()
+            text = page.text()
             text = text.replace('{{cc-by-2.0}}', '{{cc0}}')
             page.save(text, summary='Replacing license tag ({{cc-by-2.0}} -> {{cc0}})')
     print 'Done with category ' + cat.page_title
 
-site = mwclient.Site('commons.wikimedia.org')
+site = mwclient.Site(('https', 'commons.wikimedia.org'))
 site.login('username', 'password')
 replace_in_cat(site.Categories['Root category'])
 ```
