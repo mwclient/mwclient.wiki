@@ -61,4 +61,4 @@ The code `"*" * level` uses string multiplication to produce `level` stars. Outp
 * [Malus rockii]()
 
 ----
-* This page was originally imported from the old [mwclient wiki at SourceForge](https://sourceforge.net/apps/mediawiki/mwclient/). The imported version was dated from [01:04, 18 March 2012](https://sourceforge.net/apps/mediawiki/mwclient/index.php?title=Tutorial:Creating_a_page_listing_all_pages_in_a_category&oldid=137), and its only editor was Derrickcoetzee ([@dcoetzee](https://github.com/dcoetzee)).*
+*This page was originally imported from the old [mwclient wiki at SourceForge](https://sourceforge.net/apps/mediawiki/mwclient/). The imported version was dated from [01:04, 18 March 2012](https://sourceforge.net/apps/mediawiki/mwclient/index.php?title=Tutorial:Creating_a_page_listing_all_pages_in_a_category&oldid=137), and its only editor was Derrickcoetzee ([@dcoetzee](https://github.com/dcoetzee)).*
