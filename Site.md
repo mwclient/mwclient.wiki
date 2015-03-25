@@ -41,9 +41,9 @@ category2 = site.Categories['People'] # The same category as above
 
 ## Method reference ##
 
-* *(constructor)* [[Site.__init__|__init__]]
-* [[Site.login|login]]
-* [[Site.allpages|allpages]]
+* *(constructor)* [__init__](Site.__init__)
+* [login](Site.login)
+* [allpages](Site.allpages)
 * [[Site.alllinks|alllinks]]
 * [[Site.allcategories|allcategories]]
 * [[Site.allusers|allusers]]
@@ -82,7 +82,7 @@ category2 = site.Categories['People'] # The same category as above
 
 ## Data member reference ##
 
-* [[Site.Pages|Pages]]
+* [pages](Site.pages)
 * [[Site.Categories|Categories]]
 * [[Site.Images|Images]]
 * [[Site.default_namespaces|default_namespaces]]
