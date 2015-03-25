@@ -41,7 +41,7 @@ category2 = site.Categories['People'] # The same category as above
 
 ## Method reference ##
 
-* *(constructor)* [__init__](Site.__init__)
+* *(constructor)* [\__init__](Site.__init__)
 * [login](Site.login)
 * [allpages](Site.allpages)
 * [[Site.alllinks|alllinks]]
