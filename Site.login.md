@@ -44,7 +44,7 @@ Printing the log-in error result:
 ```python
 try:
     site.login('username', 'password')
-except [[LoginError]] as e:
+except LoginError as e:
     print e[1]['result']
 ```
 
