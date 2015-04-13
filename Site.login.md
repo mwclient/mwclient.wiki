@@ -10,7 +10,7 @@ If the Site object was initialized in [[Site.__init__]] with `do_init = False`, 
 
 * *(optional)* `username` (*str*) (default `None`)
 * *(optional)* `password` (*str*) (default: `None`)
-    * For behavior when username or password is `None`, see [Examples](#Examples).
+    * For behavior when username or password is `None`, see [Examples](#examples).
 * *(optional)* `cookies` (*dict*): Specifies custom cookies to include with the log-in request.
 * *(optional)* `domain` (*str*): Sends domain name for authentication; used by some MediaWiki plug-ins like [Extension:LDAP Authentication](http://www.mediawiki.org/wiki/Extension:LDAP_Authentication).
 
