@@ -12,7 +12,7 @@ As a user of mwclient, you most likely know how wikis work; this one is not diff
 By contributing content to mwclient or this wiki, you release its copyrights under the MIT license as specified in the [LICENSE.md](../blob/master/LICENSEmd) file.
 
 ## Project Logo ##
-Currently mwclient has no logo. You may propose a logo by uploading it here. If the developers like it, it might become the actual mwclient logo. By adding a logo in the gallery below, you thereby release the copyrights under the MIT license as specified in the [LICENSE.md](../blob/master/LICENSEmd) file.
+Currently mwclient has no logo. You may propose a logo by uploading it here. If the developers like it, it might become the actual mwclient logo. By adding a logo in the gallery below, you thereby release the copyrights under the MIT license as specified in the [LICENSE.md](../blob/master/LICENSE.md) file.
 
 ![Logo proposal](https://sourceforge.net/apps/mediawiki/mwclient/nfs/project/m/mw/mwclient/9/96/Logo.trim.png)
 
