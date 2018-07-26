@@ -59,6 +59,7 @@ Deletion, moving, and purging of pages is also supported. Many lists related to 
 * [redirect](Page.redirect)
 * [last_rev_time](Page.last_rev_time)
 * [edit_time](Page.edit_time)
+* [pageid](Page.pageid)
 
 ----
 *This page was originally imported from the old [mwclient wiki at SourceForge](https://sourceforge.net/apps/mediawiki/mwclient/). The imported version was dated from [01:54, 6 February 2012](https://sourceforge.net/apps/mediawiki/mwclient/index.php?title=Page&oldid=100), and its only editor was Derrickcoetzee ([@dcoetzee](https://github.com/dcoetzee)).*
