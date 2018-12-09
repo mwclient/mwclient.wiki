@@ -1,7 +1,3 @@
-## Overview documents ##
-* [README](https://github.com/mwclient/mwclient/blob/master/README.rst): distributed with mwclient, contains a brief overview of mwclient's functionality, an example, and the license.
-* [REFERENCE](https://github.com/mwclient/mwclient/blob/master/REFERENCE.md): distributed with mwclient, provides a brief, incomplete class reference.
-
 ## Tutorials ##
 
 * [[Querying Wikipedia with mwclient|Tutorial:Querying Wikipedia with mwclient]]
